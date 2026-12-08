@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Gustavo Henrique — Product Owner, Analista de Negócios e Processos (BPM)">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B221F"/>
+      <stop offset="55%" stop-color="#0F2E2A"/>
+      <stop offset="100%" stop-color="#163F37"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C8A86B"/>
+      <stop offset="100%" stop-color="#E2C78F"/>
+    </linearGradient>
+    <linearGradient id="emeraldGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1F6F5C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1F6F5C" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#F6F1E7" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base container -->
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+
+  <!-- Subtle organic depth circles -->
+  <circle cx="1050" cy="40" r="220" fill="url(#emeraldGlow)"/>
+  <circle cx="160" cy="310" r="170" fill="url(#emeraldGlow)"/>
+
+  <!-- Top champagne hairline -->
+  <rect x="48" y="36" width="64" height="3" rx="1.5" fill="url(#gold)"/>
+
+  <!-- Brand monogram badge -->
+  <g transform="translate(48, 56)">
+    <rect width="54" height="54" rx="14" fill="#1F6F5C" fill-opacity="0.28" stroke="#C8A86B" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="11" y="36" font-family="'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" letter-spacing="-1">hs</text>
+    <circle cx="42" cy="33" r="4" fill="#C8A86B"/>
+  </g>
+
+  <!-- Eyebrow tag -->
+  <text x="116" y="79" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#C8A86B" letter-spacing="2.4">HSGUSTAVOO · PRODUCT &amp; PROCESS HUB</text>
+  <text x="116" y="101" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#D9D2C5">Lavras, MG · Brasil · Remoto &amp; Híbrido</text>
+
+  <!-- Main Heading -->
+  <text x="48" y="166" font-family="'Segoe UI', Arial, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF" letter-spacing="-1">Gustavo Henrique</text>
+  <text x="48" y="204" font-family="'Segoe UI', Arial, sans-serif" font-size="21" font-weight="500" fill="#E6DFD3">Product Owner (PO) · Análise de Negócios · Processos (BPM)</text>
+
+  <!-- Value proposition line -->
+  <text x="48" y="240" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#B9C7C1">Transformo operações complexas em processos claros, backlog priorizado e entregas mensuráveis.</text>
+
+  <!-- Pill badges row -->
+  <g transform="translate(48, 262)" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600">
+    <rect x="0" y="0" width="132" height="30" rx="15" fill="#1F6F5C" fill-opacity="0.35" stroke="#1F6F5C" stroke-width="1"/>
+    <text x="66" y="19.5" text-anchor="middle" fill="#F6F1E7">Discovery &amp; PO</text>
+
+    <rect x="144" y="0" width="146" height="30" rx="15" fill="#1F6F5C" fill-opacity="0.35" stroke="#1F6F5C" stroke-width="1"/>
+    <text x="217" y="19.5" text-anchor="middle" fill="#F6F1E7">Processos (BPM)</text>
+
+    <rect x="302" y="0" width="148" height="30" rx="15" fill="#1F6F5C" fill-opacity="0.35" stroke="#1F6F5C" stroke-width="1"/>
+    <text x="376" y="19.5" text-anchor="middle" fill="#F6F1E7">Projetos &amp; Ágil</text>
+
+    <rect x="462" y="0" width="160" height="30" rx="15" fill="#C8A86B" fill-opacity="0.18" stroke="#C8A86B" stroke-opacity="0.65" stroke-width="1"/>
+    <text x="542" y="19.5" text-anchor="middle" fill="#E8D2A2">hsgustavoo.com.br</text>
+  </g>
+
+  <!-- Right-side Product Operating Flow Card -->
+  <g transform="translate(760, 44)">
+    <rect width="392" height="232" rx="16" fill="#0A1E1B" fill-opacity="0.72" stroke="#C8A86B" stroke-opacity="0.32" stroke-width="1.2"/>
+    <text x="24" y="34" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#C8A86B" letter-spacing="1.8">PRODUCT OPERATING SYSTEM</text>
+    <line x1="24" y1="46" x2="368" y2="46" stroke="#F6F1E7" stroke-opacity="0.12"/>
+
+    <!-- Step 1 -->
+    <circle cx="38" cy="76" r="11" fill="#1F6F5C"/>
+    <text x="38" y="80" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="62" y="73" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Discovery &amp; Causa-Raiz</text>
+    <text x="62" y="89" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#A9BAB4">Entrevistas, regras de negócio e AS-IS</text>
+
+    <!-- Connector -->
+    <line x1="38" y1="89" x2="38" y2="107" stroke="#C8A86B" stroke-opacity="0.45" stroke-width="1.5"/>
+
+    <!-- Step 2 -->
+    <circle cx="38" cy="118" r="11" fill="#1F6F5C"/>
+    <text x="38" y="122" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="62" y="115" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Priorização &amp; Backlog</text>
+    <text x="62" y="131" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#A9BAB4">Valor × Complexidade, Jira e Histórias</text>
+
+    <!-- Connector -->
+    <line x1="38" y1="131" x2="38" y2="149" stroke="#C8A86B" stroke-opacity="0.45" stroke-width="1.5"/>
+
+    <!-- Step 3 -->
+    <circle cx="38" cy="160" r="11" fill="#1F6F5C"/>
+    <text x="38" y="164" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="62" y="157" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Processos (BPM) &amp; Fluxo TO-BE</text>
+    <text x="62" y="173" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#A9BAB4">Miro, Notion, POPs, SLAs e Kanban</text>
+
+    <!-- Connector -->
+    <line x1="38" y1="173" x2="38" y2="191" stroke="#C8A86B" stroke-opacity="0.45" stroke-width="1.5"/>
+
+    <!-- Step 4 -->
+    <circle cx="38" cy="202" r="11" fill="#C8A86B"/>
+    <text x="38" y="206" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" fill="#0F2E2A">4</text>
+    <text x="62" y="199" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#E8D2A2">Entrega &amp; Impacto Mensurável</text>
+    <text x="62" y="215" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#C7D3CE">KPIs executivos, adoção e melhoria contínua</text>
+  </g>
+</svg>
