@@ -7,18 +7,13 @@
 <br />
 
 <div align="center">
-  <a href="https://www.hsgustavoo.com.br" target="_blank">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio%20Oficial-hsgustavoo.com.br-0F2E2A?style=for-the-badge&labelColor=C8A86B" alt="Portfólio hsgustavoo.com.br" />
-  </a>
-  <a href="https://www.hsgustavoo.com.br/portfolio.html" target="_blank">
-    <img src="https://img.shields.io/badge/Cases%20Reais-9%20Projetos-1F6F5C?style=for-the-badge" alt="Cases Reais" />
-  </a>
-  <a href="https://www.linkedin.com/in/hsgustavoo/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%2Fin%2Fhsgustavoo-0F2E2A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:gustavohenriquesilva293@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-Contato%20Direto-1F6F5C?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
-  </a>
+  <a href="https://www.hsgustavoo.com.br" target="_blank"><img src="./assets/btn-portfolio.svg" alt="Portfólio hsgustavoo.com.br" height="38" /></a>
+  &nbsp;
+  <a href="https://www.hsgustavoo.com.br/portfolio.html" target="_blank"><img src="./assets/btn-cases.svg" alt="9 Cases Reais" height="38" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/hsgustavoo/" target="_blank"><img src="./assets/btn-linkedin.svg" alt="LinkedIn /in/hsgustavoo" height="38" /></a>
+  &nbsp;
+  <a href="mailto:gustavohenriquesilva293@gmail.com"><img src="./assets/btn-email.svg" alt="Contato Direto" height="38" /></a>
 </div>
 
 <br />
@@ -49,29 +44,18 @@ Atuo na ponte entre **negócio, operação e tecnologia**: conduzo discovery com
 
 Embora meu foco de carreira **não seja programação** (e sim Produto, Negócios, Processos e Projetos), uso o GitHub como **repositório vivo de documentação de produto, governança e artefatos ágeis**:
 
-- **`po-playbook-e-cases`** — Meu playbook aberto de Product Owner: roteiros de Discovery, templates de PRD e User Stories (Critérios de Aceite em Gherkin), Matriz Valor × Complexidade e checklist de mapeamento BPM (AS-IS / TO-BE).
-- **`GestMarketing`** — Estudo de Produto (MVP) de gestão operacional de marketing para clínicas e consultores (decisões de produto, backlog de tarefas e evolução).
-- **`hr-data-anonymizer`** — Estudo de caso de Governança de Dados e LGPD voltado à sanitização de dados sensíveis de RH.
+- **[`po-playbook-e-cases`](https://github.com/hsgustavoo/po-playbook-e-cases)** — Meu playbook aberto de Product Owner: roteiros de Discovery, templates de PRD e User Stories (Critérios de Aceite em Gherkin), Matriz Valor × Complexidade e checklist de mapeamento BPM (AS-IS / TO-BE).
+- **[`GestMarketing`](https://github.com/hsgustavoo/GestMarketing)** — Estudo de Produto (MVP) de gestão operacional de marketing para clínicas e consultores (decisões de produto, backlog de tarefas e evolução).
+- **[`hr-data-anonymizer`](https://github.com/hsgustavoo/hr-data-anonymizer)** — Estudo de caso de Governança de Dados e LGPD voltado à sanitização de dados sensíveis de RH.
 - *Demais repositórios de 2024–2025 estão preservados como arquivo acadêmico da graduação em ADS (UNILAVRAS).*
 
 ---
 
 ### Caixa de Ferramentas & Métodos
 
-<p>
-  <img src="https://img.shields.io/badge/Product_Discovery-0F2E2A?style=flat-square" alt="Product Discovery" />
-  <img src="https://img.shields.io/badge/Scrum_%26_Kanban-1F6F5C?style=flat-square" alt="Scrum e Kanban" />
-  <img src="https://img.shields.io/badge/Management_3.0-0F2E2A?style=flat-square" alt="Management 3.0" />
-  <img src="https://img.shields.io/badge/Jira-1F6F5C?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
-  <img src="https://img.shields.io/badge/Miro_(AS--IS_%2F_TO--BE)-0F2E2A?style=flat-square&logo=miro&logoColor=C8A86B" alt="Miro" />
-  <img src="https://img.shields.io/badge/Notion-1F6F5C?style=flat-square&logo=notion&logoColor=white" alt="Notion" />
-  <img src="https://img.shields.io/badge/Microsoft_Planner_%26_Teams-0F2E2A?style=flat-square" alt="Planner e Teams" />
-  <img src="https://img.shields.io/badge/Excel_KPIs-1F6F5C?style=flat-square" alt="Excel KPIs" />
-  <img src="https://img.shields.io/badge/BPM_%26_POPs-0F2E2A?style=flat-square" alt="BPM e POPs" />
-  <img src="https://img.shields.io/badge/ERP_TOTVS-1F6F5C?style=flat-square" alt="ERP TOTVS" />
-  <img src="https://img.shields.io/badge/Compras_%26_Transfere.Gov-0F2E2A?style=flat-square" alt="Compras e Transfere.Gov" />
-  <img src="https://img.shields.io/badge/Zapier_%26_n8n_(No--Code)-1F6F5C?style=flat-square" alt="No-Code" />
-</p>
+<div align="center">
+  <img src="./assets/toolkit-po.svg" alt="Caixa de Ferramentas e Métodos — Produto, Processos e Domínio" width="100%" />
+</div>
 
 ### Certificações Estratégicas
 - **Linx Agile Academy:** *O Papel do Agile Master* · *Management 3.0 (Facilitador)* · *Agile Mindset*
