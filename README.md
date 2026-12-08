@@ -40,14 +40,22 @@ Atuo na ponte entre **negócio, operação e tecnologia**: conduzo discovery com
 
 ---
 
-### Como eu uso o GitHub como Product Owner
+### Projetos & Demos Interativas ao Vivo (GitHub Pages)
 
-Embora meu foco de carreira **não seja programação** (e sim Produto, Negócios, Processos e Projetos), uso o GitHub como **repositório vivo de documentação de produto, governança e artefatos ágeis**:
+Projetos que **idealizei, arquitetei e estruturei** — dando vida às entregas com apoio de IA ou em colaboração com colegas da graduação em ADS (UNILAVRAS):
 
-- **[`po-playbook-e-cases`](https://github.com/hsgustavoo/po-playbook-e-cases)** — Meu playbook aberto de Product Owner: roteiros de Discovery, templates de PRD e User Stories (Critérios de Aceite em Gherkin), Matriz Valor × Complexidade e checklist de mapeamento BPM (AS-IS / TO-BE).
-- **[`GestMarketing`](https://github.com/hsgustavoo/GestMarketing)** — Estudo de Produto (MVP) de gestão operacional de marketing para clínicas e consultores (decisões de produto, backlog de tarefas e evolução).
-- **[`hr-data-anonymizer`](https://github.com/hsgustavoo/hr-data-anonymizer)** — Estudo de caso de Governança de Dados e LGPD voltado à sanitização de dados sensíveis de RH.
-- *Demais repositórios de 2024–2025 estão preservados como arquivo acadêmico da graduação em ADS (UNILAVRAS).*
+| Projeto | Meu Papel & Como Ganhou Vida | Ver ao Vivo |
+| :--- | :--- | :---: |
+| **[`po-playbook-e-cases`](https://github.com/hsgustavoo/po-playbook-e-cases)** | Playbook autoral de PO (Discovery, PRD, Gherkin, Matriz Valor × Complexidade e BPM) | [Docs](https://github.com/hsgustavoo/po-playbook-e-cases) |
+| **[`GestMarketing`](https://github.com/hsgustavoo/GestMarketing)** | Discovery, especificação de MVP SaaS (9 status Kanban + RBAC) executado com IA | [Demo ao vivo ↗](https://hsgustavoo.github.io/GestMarketing/) |
+| **[`hr-data-anonymizer`](https://github.com/hsgustavoo/hr-data-anonymizer)** | Idealização de governança LGPD (mascaramento CPF/E-mail) executado com IA | [Simulador ao vivo ↗](https://hsgustavoo.github.io/hr-data-anonymizer/) |
+| **[`analise-de-dados-em-planilha`](https://github.com/hsgustavoo/analise-de-dados-em-planilha)** | Definição de KPIs comerciais (vendas × estoque) e validação com IA | [Dashboard ao vivo ↗](https://hsgustavoo.github.io/analise-de-dados-em-planilha/) |
+| **[`Site-Advogado`](https://github.com/hsgustavoo/Site-Advogado)** | Discovery com cliente, prototipação no Figma e entrega assistida por IA | [Site ao vivo ↗](https://hsgustavoo.github.io/Site-Advogado/) |
+| **[`Desafio-cache`](https://github.com/hsgustavoo/Desafio-cache)** | Arquitetura de API + estratégia de cache (TTL 30s) em parceria acadêmica e IA | [Simulador ao vivo ↗](https://hsgustavoo.github.io/Desafio-cache/) |
+| **[`SitedeVendas`](https://github.com/hsgustavoo/SitedeVendas)** | Fluxos, regras de validação e gestão de entrega em equipe (ADS UNILAVRAS) | [Loja ao vivo ↗](https://hsgustavoo.github.io/SitedeVendas/) |
+| **[`desafio-starwars`](https://github.com/hsgustavoo/desafio-starwars)** | Arquitetura de integração com API REST (SWAPI) e UX de busca com IA | [Explorer ao vivo ↗](https://hsgustavoo.github.io/desafio-starwars/) |
+| **[`Trabalho_Java_MySQL_Express`](https://github.com/hsgustavoo/Trabalho_Java_MySQL_Express)** | Modelagem de entidades e CRUD de Clientes/Produtos em equipe (ADS) | [App ao vivo ↗](https://hsgustavoo.github.io/Trabalho_Java_MySQL_Express/) |
+| **[`classes_e_notificacoes_em_java`](https://github.com/hsgustavoo/classes_e_notificacoes_em_java)** | Modelagem de contratos multicanal (E-mail, SMS, Push) em Java (ADS) | [Simulador ao vivo ↗](https://hsgustavoo.github.io/classes_e_notificacoes_em_java/) |
 
 ---
 
